@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>2048 小游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">2048</h1>
+
+    <div class="score-board">
+      <div class="score-item">
+        <div class="score-label">分数</div>
+        <div class="score-value" id="score">0</div>
+      </div>
+      <div class="score-item">
+        <div class="score-label">最高分</div>
+        <div class="score-value" id="best-score">0</div>
+      </div>
+    </div>
+
+    <div class="game-board" id="game-board"></div>
+
+    <div class="controls">
+      <button class="btn" id="restart-btn">重新开始</button>
+    </div>
+
+    <div class="tips">
+      操作提示: 使用方向键 ↑↓←→ 或滑动屏幕控制
+    </div>
+  </div>
+
+  <!-- 胜利弹窗 -->
+  <div class="modal-overlay" id="win-modal">
+    <div class="modal">
+      <h2>恭喜通关！</h2>
+      <p>你的分数: <span id="win-score">0</span></p>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="continue-btn">继续游戏</button>
+        <button class="btn" id="win-restart-btn">重新开始</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 失败弹窗 -->
+  <div class="modal-overlay" id="lose-modal">
+    <div class="modal">
+      <h2>游戏结束</h2>
+      <p>你的分数: <span id="lose-score">0</span></p>
+      <div class="modal-actions">
+        <button class="btn" id="lose-restart-btn">重新开始</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
